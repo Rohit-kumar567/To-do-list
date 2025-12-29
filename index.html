@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-DO-LIST</title>
+    <link rel="stylesheet" href="./public/style.css">
+</head>
+<body>
+    <h1>To Do List</h1>
+    <div class="main">
+        <!-- task input sectio -->
+        <div class="input-section">
+            <input type="text" placeholder="Add the task" id="task-input">
+            <button id="add-button">Add</button>
+        </div>
+
+        <!-- Task list section -->
+         <ul class="Task-list-section" id="task-list"></ul>
+
+         <!-- Filter section -->
+          <div class="filter-section">
+            <button id="All-button">All</button>
+            <button id="Active-button">Active</button>
+            <button id="Completed-button">Completed</button>
+          </div>
+    </div>
+    <script src="./public/javascript.js"></script>
+</body>
+</html>
